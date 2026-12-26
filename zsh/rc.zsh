@@ -54,6 +54,11 @@ if command -v direnv >/dev/null 2>&1; then
   eval "$(direnv hook zsh)"
 fi
 
+# fnm (Node version management)
+if command -v fnm >/dev/null 2>&1; then
+  eval "$(fnm env --use-on-cd --shell zsh)"
+fi
+
 # User configuration
 # Preferred editor for local and remote sessions
 export EDITOR='code'
